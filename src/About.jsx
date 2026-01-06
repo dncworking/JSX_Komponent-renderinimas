@@ -15,7 +15,7 @@ function About() {
           for joining 30 Days Of React challange.
         </p>
         <img
-          className="h-[150px] w-[150px] rounded-full"
+          className="my-[10px] h-[150px] w-[150px] rounded-full"
           src={ErikPhoto}
           alt="erik avatar image"
         />
